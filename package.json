@@ -3,7 +3,13 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "tests": "playwright test",
+    "report": "playwright show-report",
+    "tests-ui": "playwright test --headed",
+    "tests-chromium": "playwright test --project='chromium' --headed",
+    "test-debug": "playwright test --debug"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
